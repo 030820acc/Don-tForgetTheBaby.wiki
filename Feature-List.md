@@ -1,12 +1,51 @@
-On our Remember the Milk clone we want to make sure to include: 
+# MVP List
 
---The list details 
---making multiple lists
---crud operations for list items
---user auth and accounts
---search bar to find specific list items
+Don't Forget the Baby, a Remember the Milk clone, is a website for users to create and organize their own dynamic to-do lists, track their progress, and mark tasks and/or lists as complete.
 
-additional goals
+## 1. New Account Creation, Log In, Log Out, Demo/Guest Login
 
---tags for list items and smart lists to sort them by tags
---subtasks for each list item
+* Users can sign up, log in, and log out.
+* Users can use a demo log in to try the site.
+* Users can't use certain features without logging in, like SmartLists.
+* Logged in users are directed to their homepage, which shows a list of their tasks and estimated time until completion.
+* Logged out users are directed to a splash homepage.
+
+## 2. Hosting on Heroku
+
+## 3. Lists 
+
+* Users are able to add and rename lists.
+* Within each list they can see all their tasks, separated by completion status.
+
+## 4. Tasks 
+
+* Users can add tasks that belong to specific lists.
+* Each task can have custom tags such as priority, due date, time estimate, etc.
+* Users can search for tasks or lists by key words.
+
+## 5. Task Completion
+
+* When users mark their tasks as complete, the task will show up in the 'Completed' tab.
+
+## 6. Task Tracking
+
+* Users will be able to see in real time:
+    1. The number of tasks they have completed
+    2. The number of tasks they have left
+    3. The estimated total time it will take to complete all remaining tasks
+
+## 7. Production READme
+
+* Brief explanation of what the app is and does.
+* How to start development environment
+* Technologies used
+* Link to live site
+* Link to Wiki docs
+* Discussion of two features that show off the team's technical abilities
+* Discussion of both challenges faced and the way the team solved them
+* Code snippets to highlight the best code
+
+## 8. Bonus Features
+
+* Tags for list items and smart lists to sort them by tags
+* Subtasks for each list item
