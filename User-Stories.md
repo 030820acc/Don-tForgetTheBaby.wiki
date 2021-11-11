@@ -26,16 +26,16 @@
 
 ## Tasks & Lists
 
-### User wants to view task/list
+### View task/list
 * Logged-in user can see all tasks and lists that they have created.
 
-### User wants to create a task/list
+### Create a task/list
 * Logged-in user can create a new task or list.
 
-### User wants to edit a list
+### Edit a list
 * Logged-in user can edit a task or list that they have already created.
 
-### User wants to delete a list
+### Delete a list
 * Logged-in user can delete a task or list that they have created.
 
 ### Search for task or list
