@@ -8,4 +8,5 @@
     * `POST /api/tasks/new`
 
 * Users can delete a task without causing a refresh.
-`DELETE /api/tasks/:id`
+    * `DELETE /api/tasks/:id`
+        * test
