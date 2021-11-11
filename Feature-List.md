@@ -6,8 +6,7 @@ Don't Forget the Baby, a Remember the Milk clone, is a website for users to crea
 
 * Users can sign up, log in, and log out.
 * Users can use a demo log in to try the site.
-* Users can't use certain features without logging in, like SmartLists.
-* Logged in users are directed to their homepage, which shows a list of their tasks and estimated time until completion.
+* Logged in users are directed to their homepage, which shows a list of their tasks and task-lists.
 * Logged out users are directed to a splash homepage.
 
 ## 2. Hosting on Heroku
@@ -15,26 +14,21 @@ Don't Forget the Baby, a Remember the Milk clone, is a website for users to crea
 ## 3. Lists 
 
 * Users are able to add and rename lists.
-* Within each list they can see all their tasks, separated by completion status.
+* Within each list they can see all their tasks.
 
 ## 4. Tasks 
 
 * Users can add tasks that belong to specific lists.
-* Each task can have custom tags such as priority, due date, time estimate, etc.
 * Users can search for tasks or lists by key words.
+* Display estimated time to complete remaining tasks
 
-## 5. Task Completion
-
-* When users mark their tasks as complete, the task will show up in the 'Completed' tab.
-
-## 6. Task Tracking
+## 5. Task Tracking
 
 * Users will be able to see in real time:
     1. The number of tasks they have completed
     2. The number of tasks they have left
-    3. The estimated total time it will take to complete all remaining tasks
 
-## 7. Production READme
+## 6. Production READme
 
 * Brief explanation of what the app is and does.
 * How to start development environment
@@ -45,7 +39,11 @@ Don't Forget the Baby, a Remember the Milk clone, is a website for users to crea
 * Discussion of both challenges faced and the way the team solved them
 * Code snippets to highlight the best code
 
-## 8. Bonus Features
+## 7. Bonus Features
 
+* When users mark their tasks as complete, the task will show up in the 'Completed' tab.
 * Tags for list items and smart lists to sort them by tags
 * Subtasks for each list item
+* Users will be able to see in real time:
+    1. The estimated total time it will take to complete all remaining tasks
+* Sort tasks by completed tasks
