@@ -1,6 +1,4 @@
-# User Stories
-
-## Users
+# Users
 
 ### Login to account
 * User Wants to login to existing account with username and password.
@@ -24,7 +22,7 @@
 * User will click logout button in order to logout of account
 * Will be redirected to site homepage
 
-## Tasks & Lists
+# Tasks & Lists
 
 ### View task/list
 * Logged-in user can see all tasks and lists that they have created.
