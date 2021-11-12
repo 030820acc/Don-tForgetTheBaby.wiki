@@ -5,10 +5,10 @@ This web app uses the following API routes to dynamically update the page to cre
 ## Adding / Modifying / Deleting Tasks
 
 * Users can add a task without causing a refresh.
-    * `POST /api/tasks/new`
+    * `POST /api/tasks`
 
 * Users can edit a task without causing a refresh.
-    * `PUT /api/tasks/:id/edit`
+    * `PUT /api/tasks/:id`
 
 * Users can delete a task without causing a refresh.
     * `DELETE /api/tasks/:id`
