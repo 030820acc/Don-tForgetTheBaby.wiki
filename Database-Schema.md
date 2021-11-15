@@ -21,7 +21,7 @@ listId  | integer  | not null, foreign key, references lists.id  |
   column name   |   data type    |  details  |
 ------------- | -------------  | --------  |
 id  | integer  |  not null, primary key  |
-name  | string  | not null, username  |
+username  | string  | not null, username  |
 firstName  | string  | not null, first name of user  |
 lastName  | string  | not null, last name of user  |
 hashedPassword  | string  | not null, hashedPassword  |
