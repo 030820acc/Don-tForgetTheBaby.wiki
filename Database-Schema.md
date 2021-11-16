@@ -5,7 +5,7 @@
   column name   |   data type    |  details  |
 ------------- | -------------  | --------  |
 id  | integer  |  not null, primary key  |
-listName  | string  | not null, name of list  |
+listName  | string(50)  | not null, name of list  |
 userId  | integer  | not null, foreign key, references users.id  |
 
 ## `tasks`
@@ -13,7 +13,7 @@ userId  | integer  | not null, foreign key, references users.id  |
   column name   |   data type    |  details  |
 ------------- | -------------  | --------  |
 id  | integer  |  not null, primary key  |
-taskName  | string  | not null, name of task  |
+taskName  | string(50)  | not null, name of task  |
 listId  | integer  | not null, foreign key, references lists.id  |
 
 ## `users`
