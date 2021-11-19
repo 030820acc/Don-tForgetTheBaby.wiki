@@ -7,7 +7,7 @@ Don't Forget the Baby, a Remember the Milk clone, is a website for users to crea
 * Users can sign up, log in, and log out.
 * Users can use a demo log in to try the site.
 * Logged in users are directed to their homepage, which shows a list of their tasks and task-lists.
-* Logged out users are directed to a splash homepage.
+* Logged out users are directed to a splash homepage, which doubles as the sign-in page.
 
 ## 2. Hosting on Heroku
 
