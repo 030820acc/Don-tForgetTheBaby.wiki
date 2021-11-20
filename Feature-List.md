@@ -25,8 +25,7 @@ Don't Forget the Baby, a Remember the Milk clone, is a website for users to crea
 ## 5. Task Tracking
 
 * Users will be able to see in real time:
-    1. The number of tasks they have completed
-    2. The number of tasks they have left
+    1. The number of tasks they have left
 
 ## 6. Production READme
 
