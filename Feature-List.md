@@ -13,7 +13,7 @@ Don't Forget the Baby, a Remember the Milk clone, is a website for users to crea
 
 ## 3. Lists 
 
-* Users are able to add and rename lists.
+* Users are able to add lists.
 * Within each list they can see all their tasks.
 
 ## 4. Tasks 
@@ -41,7 +41,8 @@ Don't Forget the Baby, a Remember the Milk clone, is a website for users to crea
 
 ## 7. Bonus Features
 
-* When users mark their tasks as complete, the task will show up in the 'Completed' tab.
+* When users mark their tasks as complete, the task will show up in the 'Completed' tab
+* Users can rename lists and/or tasks
 * Tags for list items and smart lists to sort them by tags
 * Subtasks for each list item
 * Users will be able to see in real time:
